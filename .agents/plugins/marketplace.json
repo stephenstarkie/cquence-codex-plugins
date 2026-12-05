@@ -1,0 +1,12 @@
+{
+  "name": "cquence-codex-plugins",
+  "plugins": [
+    {
+      "name": "apple-tools",
+      "source": {
+        "source": "local",
+        "path": "./plugins/apple-tools"
+      }
+    }
+  ]
+}

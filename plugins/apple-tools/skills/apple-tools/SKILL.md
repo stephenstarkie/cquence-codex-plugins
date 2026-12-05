@@ -1,6 +1,6 @@
 ---
 name: apple-tools
-description: Work with local Apple Mail, Messages, Notes, Contacts, Calendar and Reminders using the Apple Tools desktop plugin. Use for reading and approved changes on the signed-in Mac, including preparing whole-folder Notes collaboration.
+description: Work with local Apple Mail, Messages, Notes, Contacts, Calendar, Reminders and Photos using the Apple Tools desktop plugin. Use for reading and approved changes on the signed-in Mac, including preparing whole-folder Notes collaboration.
 ---
 
 Use Apple Tools' named tool servers rather than reading the apps' private
@@ -37,3 +37,9 @@ Manage Shared Folder. Check iCloud eligibility, ownership and sharing blockers
 there. Do not use Send a Copy for collaboration, invent a share URL, treat an
 invitation as accepted, or claim access is verified from `shared=true`.
 
+For Photos, use `apple_tools_frameworks`. Request permission explicitly before
+reading. Search a bounded capture-date
+window and use the returned asset ID for a small preview. Exporting an original
+requires the exact reviewed destination, fingerprint and interactive confirmation;
+originals may include private metadata. Downloads from iCloud are opt-in. Never
+claim that a preview or export edits the Photos library or uploads a file.

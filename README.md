@@ -1,10 +1,10 @@
 # Apple Tools for Codex
 
-Apple Tools is a CQuence Robotics plugin that lets Codex work with Mail, Messages, Notes, Contacts, Calendar and Reminders on your Mac. Ask in ordinary language to find information, prepare a draft, add a reminder or update a simple note. Changes use previews and confirmation.
+Apple Tools is a CQuence Robotics plugin that lets Codex work with Mail, Messages, Notes, Contacts, Calendar, Reminders and Photos on your Mac. Ask in ordinary language to find information, prepare a draft, add a reminder or update a simple note. Changes use previews and confirmation.
 
 The plugin contains two signed and notarized Mac apps. They use Apple Events and native Apple frameworks to work with the accounts already signed in on that Mac. You do not need a source checkout, a separate .NET installation or shared Apple credentials.
 
-Version **0.1.4** provides **55 tools**: 38 in the Apple Events server and 17 in the Frameworks server.
+Version **0.1.5** provides **59 tools**: 38 in the Apple Events server and 21 in the Frameworks server.
 
 ## Install
 
@@ -18,7 +18,7 @@ You need an **Apple silicon Mac (M1 or later), macOS 14 or later**, and a curren
 
    If `codex` is already on your PATH, you can use `codex` in place of the quoted application path. If the app is installed somewhere else, adjust that path.
 
-2. Restart the ChatGPT app. Open **Plugins**, choose the **cquence-codex-plugins** marketplace, and install **Apple Tools**. Check that the installed version is **0.1.4** or later.
+2. Restart the ChatGPT app. Open **Plugins**, choose the **cquence-codex-plugins** marketplace, and install **Apple Tools**. Check that the installed version is **0.1.5** or later.
 3. Start a new Codex chat on this Mac. Grant the macOS permissions for the apps you want to use when prompted.
 
 This repository is public. Downloading the plugin does not require a GitHub account or token. The plugin supplies its two MCP servers; you do not need to add their executable paths to `config.toml` or install a separate `.pkg`.
@@ -32,6 +32,7 @@ Start with a read-only request:
 Then ask for the task you want. For example:
 
 - “Show my appointments for tomorrow.”
+- “Find photos taken last weekend and show a preview of the one I select.”
 - “Find the reminder lists on this Mac and show the outstanding items in Shopping.”
 - “Find the note called Weekly plan in Recipes.”
 - “Create a note called Weekly plan in Recipes with this text. Show me the preview before saving it.”
@@ -50,8 +51,11 @@ Codex should discover the relevant account, folder, list or recipient before act
 | Contacts | Search contacts, discover accounts, and create or update reviewed contact details. |
 | Calendar | List calendars and events, and create or update reviewed events. |
 | Reminders | List lists and reminders, read individual reminders, create or update reminders, and set completion explicitly. |
+| Photos | Search still photos by capture date, show small previews, and export a reviewed original file into an existing folder. |
 
 Notes text editing supports simple notes. Locked notes, checklists, tables, attachments and rich formatting are not rewritten by these tools. Use Notes itself for those edits. Shared note or folder changes require acknowledgement that collaborators will see them. A locally verified save does not prove that iCloud has finished syncing.
+
+Photos access is requested explicitly. Searches exclude hidden photos and use bounded date ranges. Downloads from iCloud are opt-in. Original-file exports require a preview and confirmation, never overwrite, and may contain private metadata. These tools do not edit the Photos library or upload files.
 
 ## Move from the old individual MCP servers
 
@@ -82,7 +86,7 @@ Installing the plugin does not grant access to someone else's Notes folders, cal
 
 ## Permissions and privacy
 
-Mail, Messages and Notes use macOS Automation permission. Contacts, Calendar and Reminders have their own access permissions. If access is denied, check **System Settings > Privacy & Security** and the relevant app or Automation entry. Full Disk Access is not required.
+Mail, Messages and Notes use macOS Automation permission. Contacts, Calendar, Reminders and Photos have their own access permissions. If access is denied, check **System Settings > Privacy & Security** and the relevant app or Automation entry. Full Disk Access is not required.
 
 The tools run on the Mac and return requested information to Codex. That information is then handled as part of the Codex conversation; this is not a claim that everything stays on the device. Reviewed sends and changes can also sync through the connected Apple accounts.
 

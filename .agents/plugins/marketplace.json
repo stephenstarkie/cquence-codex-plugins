@@ -7,6 +7,13 @@
         "source": "local",
         "path": "./plugins/apple-tools"
       }
+    },
+    {
+      "name": "cquence-gitlab",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cquence-gitlab"
+      }
     }
   ]
 }

@@ -1,1 +1,0 @@
-{"extensions":{"com.openai":{"interface":{"displayName":"CQuence GitLab"},"requires_local_executor":true}},"version":"0.1.2","name":"cquence-gitlab","$schema":"https:\/\/agent-plugins.org\/schemas\/1.0.0\/plugin.schema.json","description":"Use a local C# server to work with GitLab projects, issues, merge requests, and pipelines."}

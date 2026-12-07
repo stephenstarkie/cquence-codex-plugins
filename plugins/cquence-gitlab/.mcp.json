@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gitlab": {
+      "type": "stdio",
+      "command": "./server/CQuence GitLab.app/Contents/MacOS/CellMinder.GitLab.Mcp",
+      "cwd": "."
+    }
+  }
+}

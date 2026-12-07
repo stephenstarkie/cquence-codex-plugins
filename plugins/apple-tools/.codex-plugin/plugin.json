@@ -1,0 +1,1 @@
+{"name":"apple-tools","version":"0.2.1","interface":{"displayName":"Apple Tools"},"description":"Use local Apple Mail, Messages, Notes, Contacts, Calendar, Reminders and Photos on macOS, with a Numbers-first spreadsheet workflow.","extensions":{"com.openai":{"requires_local_executor":true}},"mcpServers":".\/.mcp.json","skills":".\/skills\/"}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "apple_tools": {
+      "type": "stdio",
+      "command": "./server/Apple Tools.app/Contents/MacOS/AppleTools",
+      "cwd": "."
+    }
+  }
+}

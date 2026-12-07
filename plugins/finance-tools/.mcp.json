@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "finance_tools": {
+      "type": "stdio",
+      "command": "./server/CQuence Finance Tools.app/Contents/MacOS/FinanceTools.Mcp",
+      "cwd": "."
+    }
+  }
+}

@@ -11,11 +11,18 @@
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>MonoBundle/AppleToolsFrameworks.dll</key>
+		<key>MonoBundle/Apple.Tools.Mcp.dll</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/EG0K2W+S7QONpc88AgbByUcZ9z2+/rFerg8GS0upEY=
+			Rm8nnH2CferKKZ3fU/nckN4NOFHuVOpyaDtMXlxnebo=
+			</data>
+		</dict>
+		<key>MonoBundle/AppleTools.dll</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			uvkTjgxkiqvAFp1EhiNO7jQe2wcrZ0qh9h834DuMSnA=
 			</data>
 		</dict>
 		<key>MonoBundle/Microsoft.CSharp.dll</key>
@@ -1443,91 +1450,91 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XX6WtdHWmAKcqH6nGCFOf+WNNaKhOPhI978DWvbwi3Q=
+			ZyMTOXw+yrceFWvaKswPig8omX+7OKae+QKxmRPstUE=
 			</data>
 		</dict>
 		<key>MonoBundle/libSystem.IO.Compression.Native.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			O9LAD5pTs2jsAwRLK0EFITwkkU6inZCFYLfOOwt01eQ=
+			ELirgcDGu169R6yYH6VYxoCrSi8/rpEEfeEgRzRBy9s=
 			</data>
 		</dict>
 		<key>MonoBundle/libSystem.Native.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tpF471SmIjgltZG3CD60riDHVfD9mZxM2D92ZyIqVqA=
+			/UjlyGlhyca1A6E86Z2OBQU+PUkxorIDYrSqCw+1fCo=
 			</data>
 		</dict>
 		<key>MonoBundle/libSystem.Net.Security.Native.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nC7M8/zg61RJ1/2vE5c7NA4L7fcj8686gn2O8tY+uXM=
+			8hfWwsTW8c8+f+eA/aN/V5NgmutM7DjhYNI71Ffak9U=
 			</data>
 		</dict>
 		<key>MonoBundle/libSystem.Security.Cryptography.Native.Apple.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LxzuNHLSWTC25ixZHaa4ogfYM3OhQbKOIeUxdqNLUZg=
+			RoJikxf9077ECy4CkJpGO6DmfTStvdYXcmmurLXjf18=
 			</data>
 		</dict>
 		<key>MonoBundle/libclrgc.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WoIwq4FS9Nd9Jr4kHSgH8K96cAz4UHY3kISI3ehHX5Q=
+			1fgCAPa+WHqye8ZgS9SjTqqHbWXGILlJg4V74EWGFjM=
 			</data>
 		</dict>
 		<key>MonoBundle/libclrgcexp.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PXNg+MWo4r3zmfJrZjfUmBo9YrJuVLAZmdBCx74TNnc=
+			C7JoS+vKkGgoBTjiMjcuDtkUX6paKQi/OqU6a1odtfg=
 			</data>
 		</dict>
 		<key>MonoBundle/libclrjit.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4yiue8A4LlISf9Rw/UF4KEGtWF+8y5KscL4s+CQlJGI=
+			2MBiV/REScsEnNyYpTuLNVLJKwsrmX5zE5Rm2QCdASw=
 			</data>
 		</dict>
 		<key>MonoBundle/libcoreclr.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oHmtyQg1oIuOjd4FXTeVVS/2kdPj6WxPr/nUldWJp+g=
+			SqIj9QpDrXYW27wIByC0uJ65KihtmFndJpHW1bL4BO4=
 			</data>
 		</dict>
 		<key>MonoBundle/libhostfxr.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UN54AtiCk61ZtVQA44q3H/7iAs993KNsHsY3UdscghM=
+			rrxRk1GQYcOgYPTIISsHTlgcodh58Yzt+MV3vJsrON4=
 			</data>
 		</dict>
 		<key>MonoBundle/libhostpolicy.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			INSyZSgWQkxNkhICNcyWDpXd1VJEK3Ge34QOWrJkZ9A=
+			XcYGadIjWM7z/I3I+COdhLH+5K/Cp6LPiFCV7gpI2qc=
 			</data>
 		</dict>
 		<key>MonoBundle/libmscordaccore.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RqfnUNsXXoOUy3/csAHLDthfZAiYchhgs4Ul1j4NYyo=
+			4d8x8lS5+Sy7cqdINdT6io1kMiUBtNVb+fhZEEu8Ehw=
 			</data>
 		</dict>
 		<key>MonoBundle/libmscordbi.dylib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			h5GBQ4vYZlmV0Tg/P9OdHv2t0taJWQbXlyX6rz6/OQw=
+			UXTa1BB8HGrn27oD8V+vghZWfLXW0UJjMub6d2TLUgU=
 			</data>
 		</dict>
 		<key>MonoBundle/mscorlib.dll</key>

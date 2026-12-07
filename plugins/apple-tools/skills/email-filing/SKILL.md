@@ -15,7 +15,7 @@ Apply preferences only to the accounts covered by the file, after matching them 
 
 ## Discover the filing structure
 
-- Use `apple_tools_native` for Mail. Discover the accounts signed in on the current Mac and the complete paths of relevant mailboxes. Use the account the user asked for. File across accounts only when the user has authorised that route and the receiving account is appropriate for the content.
+- Use `apple_tools` for Mail. Discover the accounts signed in on the current Mac and the complete paths of relevant mailboxes. Use the account the user asked for. File across accounts only when the user has authorised that route and the receiving account is appropriate for the content.
 - Discover the iCloud Drive folders available on the current Mac. Use comparable filed messages and documents to infer which project, property, trip or person owns the record and how it is named. Verify Mail and Drive destinations independently because their organisation may differ. Prefer the most specific established folder. If ownership or destination is genuinely ambiguous, leave the item visible and identify the missing decision. Create folders only when authorised.
 - Requests to review or propose dispositions call for a read-only pass. Use the tools' previews and confirmations when carrying out authorised changes.
 

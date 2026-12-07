@@ -1,13 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "apple_tools_native": {
+    "apple_tools": {
       "type": "stdio",
-      "command": "./server/Apple Tools Events.app/Contents/MacOS/Apple.Tools.Mcp"
-    },
-    "apple_tools_frameworks": {
-      "type": "stdio",
-      "command": "./server/Apple Tools Frameworks.app/Contents/MacOS/AppleToolsFrameworks"
+      "command": "./server/Apple Tools.app/Contents/MacOS/AppleTools"
     }
   }
 }

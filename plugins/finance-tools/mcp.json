@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "finance_tools": {
+      "type": "stdio",
+      "command": "./server/CQuence Finance Tools.app/Contents/MacOS/FinanceTools.Mcp"
+    }
+  }
+}

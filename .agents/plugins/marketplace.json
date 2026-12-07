@@ -2,18 +2,28 @@
   "name": "cquence-codex-plugins",
   "plugins": [
     {
-      "name": "apple-tools",
-      "source": {
-        "source": "local",
-        "path": "./plugins/apple-tools"
-      }
-    },
-    {
       "name": "cquence-gitlab",
       "source": {
         "source": "local",
         "path": "./plugins/cquence-gitlab"
       }
+    },
+    {
+      "name": "finance-tools",
+      "source": {
+        "source": "local",
+        "path": "./plugins/finance-tools"
+      }
+    },
+    {
+      "name": "apple-tools",
+      "source": {
+        "source": "local",
+        "path": "./plugins/apple-tools"
+      }
     }
-  ]
+  ],
+  "interface": {
+    "displayName": "CQuence Robotics Plugins"
+  }
 }

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "microsoft_tools": {
+      "type": "stdio",
+      "command": "./server/Microsoft Tools.app/Contents/MacOS/Office.Tools.Mcp",
+      "cwd": "."
+    }
+  }
+}

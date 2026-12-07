@@ -1,0 +1,1 @@
+{"mcpServers":".\/.mcp.json","name":"microsoft-tools","description":"Use Microsoft Word and Excel on macOS through native Apple Events.","interface":{"displayName":"Microsoft Tools"},"extensions":{"com.openai":{"requires_local_executor":true}},"version":"0.1.1"}

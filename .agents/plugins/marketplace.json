@@ -16,6 +16,13 @@
       }
     },
     {
+      "name": "cquence-erpnext",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cquence-erpnext"
+      }
+    },
+    {
       "name": "apple-tools",
       "source": {
         "source": "local",

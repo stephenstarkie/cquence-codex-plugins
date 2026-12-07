@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "erpnext_oauth": {
+      "type": "stdio",
+      "command": "./server/CQuence ERPNext.app/Contents/MacOS/CellMinder.ERP.Mcp"
+    }
+  }
+}

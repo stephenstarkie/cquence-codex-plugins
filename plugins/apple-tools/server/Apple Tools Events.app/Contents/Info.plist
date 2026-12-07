@@ -11,14 +11,14 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>0.1.8</string>
+	<string>0.1.9</string>
 	<key>CFBundleVersion</key>
-	<string>0.1.8</string>
+	<string>0.1.9</string>
 	<key>LSMinimumSystemVersion</key>
 	<string>14.0</string>
 	<key>LSUIElement</key>
 	<true/>
 	<key>NSAppleEventsUsageDescription</key>
-	<string>Use Mail, Messages and Notes through individually reviewed operations in Codex.</string>
+	<string>Use Mail, Messages, Notes and enabled Shortcuts in Codex.</string>
 </dict>
 </plist>

@@ -20,3 +20,8 @@ at the user's request, with the exact Company ID. The user confirms this local
 setting once. It grants no ERPNext permissions. Preview each operation, use the
 returned fingerprint and reviewed revisions, and let the user confirm the write
 in Codex. Do not run writes unattended.
+
+For multiple journal drafts, prefer `erp_finance_preview_journal_draft_batch`
+and `erp_finance_create_journal_draft_batch`. Present the exact proposed
+drafts together and use their batch fingerprint. Inspect all item results
+before retrying a stopped batch. Posting still requires separate approval.

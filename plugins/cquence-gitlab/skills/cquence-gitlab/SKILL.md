@@ -17,3 +17,10 @@ authorization codes into chat.
 An unavailable write is not permission to switch credentials or use a direct
 API. Each GitLab write still needs approval of the exact target and change.
 Verify the resulting GitLab state before retrying any uncertain write.
+
+For routine issue title or existing-label changes in one project, prefer
+`gitlab_preview_issue_edit_batch` and `gitlab_apply_issue_edit_batch`.
+Use the numeric project ID, at most ten issue edits and a source reference.
+The preview is read-only; the exact fingerprinted batch needs one approval.
+Inspect per-issue results before retrying a stopped batch. Do not use the
+batch for closing issues, deleting content, merging, deploying or publishing.

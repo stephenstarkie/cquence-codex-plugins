@@ -35,6 +35,13 @@
         "source": "local",
         "path": "./plugins/microsoft-tools"
       }
+    },
+    {
+      "name": "kicad-tools",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kicad-tools"
+      }
     }
   ],
   "interface": {

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "kicad_tools": {
+      "type": "stdio",
+      "command": "./server/CQuence KiCad Tools.app/Contents/MacOS/KiCad.Tools.Mcp",
+      "cwd": "."
+    }
+  }
+}

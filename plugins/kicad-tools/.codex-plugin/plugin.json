@@ -1,0 +1,1 @@
+{"name":"kicad-tools","extensions":{"com.openai":{"requires_local_executor":true}},"skills":".\/skills\/","interface":{"displayName":"KiCad Tools"},"description":"Inspect and edit the open KiCad PCB, and check or export saved KiCad documents.","version":"0.1.0","mcpServers":".\/.mcp.json"}

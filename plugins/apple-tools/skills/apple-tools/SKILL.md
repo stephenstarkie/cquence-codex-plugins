@@ -8,6 +8,12 @@ storage or falling back to UI automation. Prefer discovery tools to guessing
 account, list or mailbox identifiers. Read macOS permission status or ask the
 user to grant the narrow access needed when a tool reports it is unavailable.
 
+When a requested Apple app action is missing or refused as unsupported, leave
+that action pending and send the capability request to the responsible
+development chat when authorised. Do not substitute Computer Use, AppleScript,
+simulated input, private storage access or a flattened document. Completing an
+action elsewhere does not authorise replaying it when the new tool arrives.
+
 For spreadsheets, use the bundled `numbers-first` skill. It permits working
 in the visible Numbers app when the required operation has no MCP tool.
 
@@ -19,9 +25,30 @@ content review. Inspect the authoritative app before repeating an operation
 reported as unverified, pending sync or timed out; never retry a send blindly.
 
 For Notes, use exact account/folder/note IDs from
-discovery. Native note text edits support simple notes only; do not work around
-the rich-content guard by flattening checklists, tables or attachments. Shared
-folder and note edits require acknowledgement that collaborators see changes.
+discovery. Plain-text edits support simple notes. For supported formatted notes,
+use `apple_notes_append_formatted` with typed paragraphs/runs and exact HTTP(S)
+link targets, or `apple_notes_update_formatted_text` for unique body phrases
+within a single formatted run. Never replace the whole note with plain text.
+These tools reject unsupported formatting, tables, checklists and attachments
+before writing. Read the current revision, preview exact content and links,
+confirm, and inspect the resulting formatting/link verification. An unverified
+result must not be repeated automatically. Shared edits need acknowledgement.
+
+Use `apple_notes_move_to_recently_deleted` only for an exact selected active
+note with its current revision. It requires preview and independent confirmation,
+an upgraded account, discoverable active source and shared-change acknowledgement.
+Supply the exact discovered Recently Deleted folder ID and obtain confirmation
+of that folder's role before setting `confirmRecentlyDeletedFolder`. The API
+exposes no role marker; names alone are not proof. That folder and its
+descendants are never eligible sources. If its identity cannot be confirmed,
+leave removal pending.
+For a shared note/folder, obtain explicit confirmation that the user owns it
+before setting `confirmSharedOwnership`; the API cannot identify ownership.
+Removing a participant's shared note has different recovery semantics and is
+outside this tool's scope. Never attempt to delete a note already removed from
+its source or to purge Recently Deleted. The result verifies source removal
+only. Membership in the confirmed recovery folder is reported when readable,
+but that folder's role, recovery, cloud sync and collaborator sync are not verified.
 
 For live collaboration on a whole Notes folder, use
 `apple_notes_prepare_folder_sharing` with exact recipients, view/edit permission

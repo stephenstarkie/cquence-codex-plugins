@@ -31,6 +31,13 @@ verified draft's compose ID and body fingerprint, keeping body and envelope
 unchanged. If verification fails or a name is already attached, inspect the saved
 draft in Mail before retrying. None of these operations send Mail.
 
+For alerts on timed appointments, list the exact calendar's events with
+`includeDetails: true` to read current alarms. Use `addAlertMinutesBefore`
+in a new appointment proposal or on its own in an exact appointment update.
+For example, `[1020, 120]` means 17 and 2 hours before. Review the planned,
+existing and elapsed alerts; this operation appends and never clears alarms.
+A local readback is not confirmation of Google or other provider sync.
+
 For Notes, use exact account/folder/note IDs from
 discovery. Plain-text edits support simple notes. For supported formatted notes,
 use `apple_notes_append_formatted` with typed paragraphs/runs and exact HTTP(S)

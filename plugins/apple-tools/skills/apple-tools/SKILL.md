@@ -31,6 +31,12 @@ verified draft's compose ID and body fingerprint, keeping body and envelope
 unchanged. If verification fails or a name is already attached, inspect the saved
 draft in Mail before retrying. None of these operations send Mail.
 
+If Calendar access fails, use `apple_calendar_access_status` to check the
+EventKit status and the Apple Tools version and process serving this chat. This
+check does not prompt or read calendars. If the process predates a plugin
+update, restart Codex so the conversation reconnects, then check again. For
+Denied on the current version, check macOS Privacy & Security > Calendars.
+
 For alerts on timed appointments, list the exact calendar's events with
 `includeDetails: true` to read current alarms. Use `addAlertMinutesBefore`
 in a new appointment proposal or on its own in an exact appointment update.
@@ -47,6 +53,16 @@ These tools reject unsupported formatting, tables, checklists and attachments
 before writing. Read the current revision, preview exact content and links,
 confirm, and inspect the resulting formatting/link verification. An unverified
 result must not be repeated automatically. Shared edits need acknowledgement.
+
+Do not treat Notes HTML, plain text, or Markdown task syntax as a native
+checklist or proof of checked state. The Notes Apple Events interface has no
+checklist item operations. Some macOS versions expose **Append Checklist Item**
+and **Set Checklist Items Checked** in Shortcuts. These are separate from the
+Notes MCP tools: use them only through an exact, user-reviewed and enabled
+shortcut when requested. Require an explicit note target, not the visible
+note. Prefer explicit check/uncheck to toggle. Do not use text matching for
+ambiguous items. Do not claim a checked state or a preserved checklist unless
+verified. Leave conversion of existing lines and other unverified edits pending.
 
 Use `apple_notes_move_to_recently_deleted` only for an exact selected active
 note with its current revision. It requires preview and independent confirmation,
@@ -93,3 +109,16 @@ window and use the returned asset ID for a small preview. Exporting an original
 requires the exact reviewed destination, fingerprint and interactive confirmation;
 originals may include private metadata. Downloads from iCloud are opt-in. Never
 claim that a preview or export edits the Photos library or uploads a file.
+
+For Calendar, discover all accounts and calendars through EventKit, including
+non-iCloud accounts. Search across all calendars by omitting calendarIds; do not
+infer complete availability from truncated results. Use get_event for detailed
+notes, links, recurrence, alerts and attendee status. All-day input uses dates
+with an exclusive end and a time-zone context; EventKit stores floating days.
+For recurring changes, reuse occurrenceStart exactly from discovery and choose
+ThisEvent or ThisAndFollowing explicitly. Detached exceptions cannot be used to
+change the following series. Changing a repeat pattern can reset future
+exceptions. Preview and confirm the exact change, including deletion; never
+retry an unverified outcome blindly. EventKit does not expose invitations, RSVP
+changes or event attachment management, so meeting changes are refused. Do not
+fall back to computer use for Calendar. Local verification does not prove sync.

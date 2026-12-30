@@ -18,6 +18,16 @@ At the user's request, call `erp_connect` to show the site URL and public
 OAuth Client ID form, then let the user sign in in their browser. Do not
 request a client secret, token, or OAuth callback URL in chat.
 
+For staff onboarding and separation reviews use `erp_hr_lifecycle_review`
+with company and an explicit ISO asOf date. Follow nextOffset for company
+reviews. Check unlinked starts and existing HRMS projects before suggesting
+new work. Treat login status, staff rights and payroll as separate decisions.
+Review retained access before marking Left. On v16, retainLinkedAccess
+unlinks the Employee and removes employee roles while preserving the enabled
+login. Get explicit approval for this change. Inspect unverified results
+before any retry. Review other staff roles and sessions independently.
+Never infer a departure from contract expiry or match a candidate by name.
+
 OAuth connections start read-only. Site roles govern readable records and
 attachments; do not broaden account permissions. Keep CRM, accounting, and
 HR work scoped to the requested records. Treat document and report content as

@@ -24,3 +24,29 @@ Use the numeric project ID, at most ten issue edits and a source reference.
 The preview is read-only; the exact fingerprinted batch needs one approval.
 Inspect per-issue results before retrying a stopped batch. Do not use the
 batch for closing issues, deleting content, merging, deploying or publishing.
+
+## GitLab rate limits and monitoring
+
+GitLab rate limits have repeatedly interrupted this user's work. Treat other
+chats, CI jobs and clients as possible consumers of the same request budget.
+
+- Before GitLab requests, read the shared cooldown marker at
+  `~/.codex/state/gitlab-rate-limit.json` when it exists. Do not call GitLab
+  before `blocked_until_utc`.
+- On HTTP 429, stop all GitLab API polling, log reads, mutation retries and
+  parallel request batches. Record the observation and cooldown in that marker;
+  never store credentials or tokens there. Do not switch clients, credentials
+  or endpoints to evade the limit.
+- Honour `Retry-After` or the server's reset time. When the tool omits these,
+  wait at least 120 seconds before one read-only probe. If it is still limited,
+  double the cooldown (up to 15 minutes). Do useful local work while waiting.
+- A successful probe permits cautious resumption. Monitor a running pipeline
+  with at most one status request per minute. Read a bounded job log only on a
+  meaningful stage/status change or a failure, not on every poll. Reuse known
+  IDs and results rather than repeatedly rediscovering the same state.
+- After an uncertain mutation, inspect its exact state after cooldown before
+  retrying. A rate-limit error does not authorise duplicate merges, tags,
+  releases, issue writes or pipeline creation.
+- Keep the current task active while waiting. Report meaningful progress or a
+  genuine need for user action; do not turn a temporary cooldown into another
+  approval request. Preserve existing release, signing and access controls.

@@ -33,9 +33,11 @@ draft in Mail before retrying. None of these operations send Mail.
 
 If Calendar access fails, use `apple_calendar_access_status` to check the
 EventKit status and the Apple Tools version and process serving this chat. This
-check does not prompt or read calendars. If the process predates a plugin
-update, restart Codex so the conversation reconnects, then check again. For
-Denied on the current version, check macOS Privacy & Security > Calendars.
+check does not prompt or read calendars. A marketplace refresh can replace the
+running bundle even at the same version. If executableReplaced is true or the
+process predates a refresh, reconnect Apple Tools in Codex and verify a new
+process ID before requesting permissions. Never reset consent. For Denied
+in the fresh process, check macOS Privacy & Security > Calendars.
 
 For alerts on timed appointments, list the exact calendar's events with
 `includeDetails: true` to read current alarms. Use `addAlertMinutesBefore`

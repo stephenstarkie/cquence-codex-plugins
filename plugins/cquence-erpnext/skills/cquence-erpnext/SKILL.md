@@ -3,6 +3,16 @@ name: cquence-erpnext
 description: Connect to ERPNext and use the CQuence ERPNext plugin for CRM, accounting, and HR operations.
 ---
 
+For staging BOMs only, use the isolated `erp_staging_bom_connect` with the
+staging public OAuth client ID and browser consent. Never use `erp_connect`,
+production credentials or the shop identity for this. Verify the staging site
+and user, then use `erp_staging_bom_lookup` with type BOM for draft discovery
+and exact name for revision and child row IDs. Preview with
+`erp_staging_bom_save_draft` approved=false. Preserve existing rows in order,
+use stock units, and require explicit approval, fingerprint and interactive
+confirmation before saving. Inspect the resulting draft before any retry.
+No submit, cancel or delete. `erp_staging_bom_disconnect` forgets staging only.
+
 Use `erp_connection_status` to check setup before diagnosing ERPNext access.
 At the user's request, call `erp_connect` to show the site URL and public
 OAuth Client ID form, then let the user sign in in their browser. Do not
